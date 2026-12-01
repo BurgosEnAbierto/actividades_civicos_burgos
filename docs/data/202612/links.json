@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "month": "202612",
+    "scraped_at": "2026-12-01T05:00:03.286970+00:00",
+    "source": "https://www.aytoburgos.es/es/servicios-y-programas/-/asset_publisher/rCUegBWr9yud/content/agendacivicos"
+  },
+  "links": [
+    {
+      "civico_id": "rio_vena",
+      "title": "RIO VENA AGENDA DICIEMBRE 2026",
+      "url": "https://www.aytoburgos.es/documents/38509/0/agenda+DICIEMBRE+26+R%C3%ADo+Vena+-.pdf/e89f843c-a958-5d74-f01d-95c8793dc2c5?t=1796043798497",
+      "filename": "e89f843c-a958-5d74-f01d-95c8793dc2c5",
+      "is_new": true
+    },
+    {
+      "civico_id": "gamonal_norte",
+      "title": "GAMONAL NORTE AGENDA DICIEMBRE 2026",
+      "url": "https://www.aytoburgos.es/documents/38509/0/Agenda++Diciembre+26+Gamonal+Norte.pdf/a0379146-9b9f-0135-a959-96971f27f3a7?t=1796043817265",
+      "filename": "a0379146-9b9f-0135-a959-96971f27f3a7",
+      "is_new": true
+    },
+    {
+      "civico_id": "huelgas",
+      "title": "HUELGAS-EL PILAR AGENDA DICIEMBRE 2026",
+      "url": "https://www.aytoburgos.es/documents/38509/0/AGENDA+DICIEMBRE+26+HUELGAS.pdf/51833075-8a35-6b8e-7d5a-cb19f73647f6?t=1796043831393",
+      "filename": "51833075-8a35-6b8e-7d5a-cb19f73647f6",
+      "is_new": true
+    },
+    {
+      "civico_id": "vista_alegre",
+      "title": "VISTA ALEGRE AGENDA DICIEMBRE 2026",
+      "url": "https://www.aytoburgos.es/documents/38509/0/Agenda+diciembre+26+VA.pdf/f4fc3f5e-289b-425f-9557-5151f2531522?t=1796043845297",
+      "filename": "f4fc3f5e-289b-425f-9557-5151f2531522",
+      "is_new": true
+    },
+    {
+      "civico_id": "san_juan",
+      "title": "SAN JUAN AGENDA DICIEMBRE 2026",
+      "url": "https://www.aytoburgos.es/documents/38509/0/Agenda+Diciembre+26+San+Juan.pdf/8c636e49-6bee-89b1-8199-69b7cfc055a0?t=1796043857566",
+      "filename": "8c636e49-6bee-89b1-8199-69b7cfc055a0",
+      "is_new": true
+    }
+  ]
+}
