@@ -12,6 +12,6 @@ HEADERS = {
 }
 
 def fetch_page(url: str) -> str:
-    response = requests.get(url, headers=HEADERS, timeout=30)
+    response = requests.get(url, headers=HEADERS, verify=False, timeout=30)
     response.raise_for_status()
     return response.text

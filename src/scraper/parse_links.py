@@ -6,15 +6,11 @@ PDF_PATTERN = re.compile(r"\.pdf($|[/?#])", re.IGNORECASE)
 
 def extract_pdf_links(html: str) -> list[dict]:
     soup = BeautifulSoup(html, "html.parser")
-
-    sections = soup.select("section.documents")
-    if len(sections) < 2:
-        return []
-
-    target = sections[1]
     links = []
 
-    for a in target.select("ul.documents li a"):
+    # No asumir que los documentos estén en una section.documents concreta:
+    # la web ha cambiado el número y la estructura de esas secciones.
+    for a in soup.select("a[href]"):
         href = a.get("href")
         if not href or not PDF_PATTERN.search(href):
             continue
