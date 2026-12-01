@@ -21,7 +21,7 @@ def download_pdf(url: str, output_dir: Path) -> Path:
 
     logger.info("Descargando PDF: %s", filename)
 
-    r = requests.get(url, headers=HEADERS)
+    r = requests.get(url, headers=HEADERS, verify=False)
     r.raise_for_status()
 
     path.write_bytes(r.content)
