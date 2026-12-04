@@ -1,7 +1,7 @@
 {
   "meta": {
     "month": "202612",
-    "scraped_at": "2026-12-03T05:00:04.065411+00:00",
+    "scraped_at": "2026-12-04T05:00:03.963495+00:00",
     "source": "https://www.aytoburgos.es/es/servicios-y-programas/-/asset_publisher/rCUegBWr9yud/content/agendacivicos"
   },
   "links": [
@@ -45,6 +45,13 @@
       "title": "SAN AGUSTÍN AGENDA DICIEMBRE 2026",
       "url": "https://www.aytoburgos.es/documents/38509/0/Agenda+DICIEMBRE+2026+San+Agust%C3%ADn.pdf/2dfdbd79-1e77-e7e2-94c2-46e245aa8800?t=1796202155909",
       "filename": "2dfdbd79-1e77-e7e2-94c2-46e245aa8800",
+      "is_new": false
+    },
+    {
+      "civico_id": "capiscol",
+      "title": "CAPISCOL AGENDA DICIEMBRE 2026",
+      "url": "https://www.aytoburgos.es/documents/38509/0/AGENDA+diciembre+26+CAPISCOL.pdf/1ebb7633-1a67-ede6-1fee-023777a89d5f?t=1796306495903",
+      "filename": "1ebb7633-1a67-ede6-1fee-023777a89d5f",
       "is_new": true
     }
   ]
